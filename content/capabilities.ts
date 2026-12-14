@@ -102,6 +102,6 @@ export const capabilityAreas: CapabilityArea[] = [
 /** The resume PDF is generated from the /resume page's print layout. */
 /** Resume summary (kept separate from the homepage introduction). */
 export const resumeSummary =
-  "I work across public health programme implementation, monitoring and evaluation, and health information systems. My experience spans HIV/PMTCT programmes and primary healthcare, with a growing interest in epidemiological research, surveillance and One Health.";
+  "I am a public health programme professional with experience in programme implementation, health systems strengthening, monitoring, evaluation and learning, and performance monitoring across HIV/PMTCT programmes and primary healthcare. My research interests include epidemiology, disease surveillance and One Health.";
 
 export const RESUME_PDF = "/cv/Abi-Precious-Jibrin-Resume.pdf";
