@@ -6,8 +6,8 @@ export const hero = {
   name: siteConfig.name,
   statement: siteConfig.message,
   intro:
-    "I work across public health programme implementation and management, monitoring, evaluation and learning (MEAL), and health information systems, with research interests in epidemiology, disease surveillance and One Health.",
-  now: { label: "Currently", text: "Project Officer, Adopt-A-Health-Facility Programme at PSHAN" },
+    "I am a public health programme professional with experience in programme implementation, health systems strengthening, monitoring and evaluation, and performance monitoring across primary healthcare and HIV programmes. My interests include epidemiology, disease surveillance and One Health.",
+  now: { label: "Most Recent Role", text: "Project Officer, Adopt-A-Health-Facility Programme at PSHAN · February–November 2026" },
   primary: { label: "View My Work", href: "/projects" },
   secondary: { label: "View Resume", href: "/resume" },
 };
@@ -81,7 +81,7 @@ export const howIWork = {
     {
       name: "Monitor",
       text: "Review indicators, assess data quality, track performance and communicate what the data shows.",
-      inWork: "At PSHAN I turn routine HMIS data into monthly indicator analyses, dashboards and reports for programme reviews.",
+      inWork: "At PSHAN, I translated routine HMIS data into monthly indicator analyses, dashboards and reports for programme reviews.",
     },
     {
       name: "Improve",
@@ -109,7 +109,7 @@ export const experienceSnapshot = {
  * genuine photograph that matches the brief is supplied.
  */
 export const experienceVisuals: Record<string, ExperienceVisual> = {
-  "PSHAN-2026 – Present": {
+  "PSHAN-2026 – November 2026": {
     kind: "image",
     src: "/experience/pshan-dashboard-reconstructed.png",
     alt: "",
@@ -153,7 +153,7 @@ export const closingCta = {
 export const selectedAchievements = {
   h2: "Selected Achievements",
   intro:
-    "Selected contributions across public health programme implementation, performance monitoring, health data quality and independent research.",
+    "Selected contributions across public health programme implementation, health systems strengthening, performance monitoring, epidemiological research and One Health.",
   items: [
     {
       figure: "60+",
