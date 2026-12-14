@@ -37,7 +37,7 @@ export const journey = {
   statement:
     "Different roles, experiences and interests have shaped my journey. One thread has remained consistent: using information and better systems to improve health.",
   axis: { from: 2011, to: 2027, ahead: 2029 },
-  present: 2026.83, // November 2026
+  present: 2026.95, // December 2026
   tracks: [
     "Academic foundation",
     "Public health entry",
@@ -108,10 +108,9 @@ export const journey = {
       title: "Project Officer, Adopt-A-Health-Facility Programme",
       short: "Project Officer, PSHAN",
       org: "PSHAN",
-      dates: "February 2026 – Present",
+      dates: "February 2026 – November 2026",
       start: 2026.08,
-      end: 2026.83,
-      current: true,
+      end: 2026.92,
       description: "Programme monitoring, MEAL, facility reporting, data quality and primary healthcare performance across 60+ primary healthcare facilities in 33 states and the FCT.",
       learning: "Developed an HMIS and data-quality training plan, and reporting checklists, to tackle recurring data-quality gaps.",
       link: { href: "/experience", label: "See this role on the Experience page" },
