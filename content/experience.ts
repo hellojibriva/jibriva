@@ -18,7 +18,7 @@ export const progression: Record<string, string> = {
   "WHO, Jigawa State": "Where I started: field surveillance and independent monitoring of polio campaigns.",
   "SCIDaR-2021 – 2022": "Learning programme data from the inside: entry, checks and reconciliation in DHIS2.",
   "SCIDaR-2023 – 2026": "Leading a workstream: PMTCT implementation, indicators, data quality and reporting.",
-  PSHAN: "Now: monitoring and performance analysis across a primary healthcare facility network.",
+  PSHAN: "Most recent role: monitoring and performance analysis across a primary healthcare facility network (February–November 2026).",
 };
 
 export const achievements = [
