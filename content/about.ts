@@ -9,8 +9,8 @@ export const aboutHero = {
 
 /* Sources: Abi's CV of 31 Oct 2026 and her chat instructions. Written in her own voice — keep it plain. */
 export const profile = [
-  "Most of my work has been about making programme data reliable and useful: checking it, reporting it, and following up on what it shows. I currently work as a Project Officer on the Adopt-A-Health-Facility Programme at the Private Sector Health Alliance of Nigeria (PSHAN), supporting monitoring and performance analysis across 60+ primary healthcare facilities in 33 states and the FCT.",
-  "Before PSHAN, I worked at the Solina Centre for International Development and Research (SCIDaR) on PEPFAR/USAID-funded HIV programmes — first as a Data Entry Clerk on ACHIEVE, then as Programme Officer and PMTCT Workstream Lead on ASPIRE. I started out with the World Health Organization in Jigawa State, monitoring polio vaccination campaigns during my National Youth Service.",
+  "I am a public health programme professional focused on implementation, health systems strengthening, monitoring, evaluation and learning, and evidence-informed improvement. Most recently, I worked as a Project Officer on the Adopt-A-Health-Facility Programme at the Private Sector Health Alliance of Nigeria (PSHAN), supporting monitoring and performance analysis across 60+ primary healthcare facilities in 33 states and the FCT.",
+  "At the Solina Centre for International Development and Research (SCIDaR), I worked on PEPFAR/USAID-funded HIV programmes — first as a Data Entry Clerk on ACHIEVE, then as Programme Officer and PMTCT Workstream Lead on ASPIRE. Earlier, I supported polio campaign surveillance and independent monitoring with the World Health Organization in Jigawa State during my National Youth Service.",
   "My degree is in animal science, and it's a large part of why epidemiology, zoonotic disease surveillance and One Health interest me — many of the diseases that matter for public health begin in animals. I'm developing that interest through epidemiological research and independent projects, alongside my programme work.",
 ];
 
@@ -103,7 +103,7 @@ export const askMe = {
       q: "What kind of public-health programmes have I worked on?",
       a: [
         "HIV prevention, treatment and PMTCT on PEPFAR/USAID-funded programmes at SCIDaR — first on ACHIEVE, then on ASPIRE, where I led the PMTCT workstream.",
-        "Primary healthcare through PSHAN's Adopt-A-Health-Facility Programme, where I support monitoring and performance analysis across 60+ primary healthcare facilities in 33 states and the FCT.",
+        "Primary healthcare through PSHAN's Adopt-A-Health-Facility Programme, where I supported monitoring and performance analysis across 60+ primary healthcare facilities in 33 states and the FCT.",
         "Earlier, polio vaccination campaigns in Jigawa State with the World Health Organization, during my National Youth Service.",
       ],
     },
@@ -111,13 +111,13 @@ export const askMe = {
       q: "How do I approach monitoring, evaluation and data quality?",
       a: [
         "I start by asking whether the data can be trusted. I check routine facility data for missing, inconsistent or unusual values and follow up with facilities until they are corrected.",
-        "Only then do I analyse indicators and turn them into reports and dashboards. Where the same data-quality problems keep returning, I look for the cause — that's why I developed an HMIS and data-quality training plan and reporting checklists at PSHAN.",
+        "Only then do I analyse indicators and turn them into reports and dashboards. Where the same data-quality problems keep returning, I look for the cause — that's why I developed an HMIS and data-quality training plan and reporting checklists during my PSHAN role.",
       ],
     },
     {
       q: "What experience do I have supporting primary healthcare facilities?",
       a: [
-        "At PSHAN I work with facility Officers-in-Charge and local government M&E structures on reporting gaps, outstanding submissions and implementation challenges, and I supervise programme liaison officers who support the facilities directly.",
+        "At PSHAN, I worked with facility Officers-in-Charge and local government M&E structures on reporting gaps, outstanding submissions and implementation challenges, and supervised programme liaison officers who supported the facilities directly.",
         "On ASPIRE I worked with facility focal persons on HIV and PMTCT service delivery, reviewing records, registers and reports.",
       ],
     },
