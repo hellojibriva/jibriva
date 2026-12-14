@@ -13,7 +13,7 @@ export const career: CareerRole[] = [
     organisation: "Private Sector Health Alliance of Nigeria (PSHAN)",
     organisationShort: "PSHAN",
     period: "February 2026 – November 2026",
-    years: "2026 – November 2026",
+    years: "2026",
     context: "A programme supporting 60+ primary healthcare facilities in 33 states and the FCT, across Nigeria's six geopolitical zones, monitored through routine facility HMIS data.",
     tools: ["Routine HMIS data", "Microsoft Excel", "Power BI dashboards", "Programme reports and presentations"],
     highlight: "Developed an HMIS and data-quality training plan, and family planning and mortality reporting checklists, to tackle recurring data-quality gaps.",
