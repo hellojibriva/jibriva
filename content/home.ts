@@ -109,7 +109,7 @@ export const experienceSnapshot = {
  * genuine photograph that matches the brief is supplied.
  */
 export const experienceVisuals: Record<string, ExperienceVisual> = {
-  "PSHAN-2026 – November 2026": {
+  "PSHAN-2026": {
     kind: "image",
     src: "/experience/pshan-dashboard-reconstructed.png",
     alt: "",
