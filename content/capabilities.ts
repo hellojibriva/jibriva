@@ -43,7 +43,7 @@ export const capabilityAreas: CapabilityArea[] = [
     toolsIndependent: [],
     examples: [
       { text: "Led the PMTCT workstream, with activity plans costed and spending tracked against approved budgets.", source: "SCIDaR · ASPIRE" },
-      { text: "Coordinate with facility Officers-in-Charge and LGA M&E structures, and supervise programme liaison officers.", source: "PSHAN · ADHFP" },
+      { text: "Coordinated with facility Officers-in-Charge and LGA M&E structures, and supervised programme liaison officers.", source: "PSHAN · ADHFP" },
     ],
   },
   {
