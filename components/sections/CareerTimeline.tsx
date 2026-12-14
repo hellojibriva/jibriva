@@ -61,9 +61,6 @@ export function CareerTimeline({ roles, notes }: { roles: CareerRole[]; notes: (
             />
             <span className="mt-4 flex items-center gap-2 text-[13px] font-semibold tracking-[0.06em] text-gold-text max-md:mt-0">
               {r.years}
-              {i === roles.length - 1 && (
-                <span className="rounded-full bg-gold px-2 py-px text-[10.5px] font-bold uppercase tracking-[0.08em] text-ink">Current</span>
-              )}
             </span>
             <span className={cn("mt-1 font-serif text-[18px] font-semibold leading-snug transition-colors", active === i ? "text-navy" : "text-text-muted group-hover:text-navy")}>
               {r.title}
