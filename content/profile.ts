@@ -23,7 +23,7 @@ export const career: CareerRole[] = [
         { value: "33 + FCT", label: "states covered" },
         { value: "80+", label: "HMIS indicators monitored" },
       ],
-      note: "Programme scale across Nigeria's six geopolitical zones. I support monitoring and performance analysis within the programme.",
+      note: "Programme scale across Nigeria's six geopolitical zones. I supported monitoring and performance analysis within the programme."
     },
     responsibilities: [
       "I supported programme monitoring, implementation follow-up and performance analysis across 60+ primary healthcare facilities in 33 states and the FCT, spanning Nigeria's six geopolitical zones.",
